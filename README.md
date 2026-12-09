@@ -50,20 +50,23 @@ Delivery rates are calculated using completed orders.
 - Longer delivery distances are associated with poorer delivery performance.
 - Adverse weather conditions are associated with lower on-time delivery rates.
 
-## Project Progress
 
-- [x] Dataset preparation
-- [x] Excel data cleaning
-- [x] Excel data analysis
-- [x] Excel pivot tables
-- [x] Excel dashboard
-- [x] SQL database creation
-- [x] SQL data import
-- [ ] SQL data cleaning and validation
-- [ ] SQL business analysis
-- [ ] Python exploratory data analysis
-- [ ] Power BI dashboard
-- [ ] Final business recommendations
+
+Raw Data:
+The dataset used for delivery performance analysis.
+
+
+Dashboard:
+A visual representation of delivery performance and key metrics.
+
+
+Data Analysis:
+Detailed analysis of delivery performance and factors affecting delivery efficiency.
+
+
+Conclusion:
+This project demonstrates my skills in Excel, data analysis, data visualization, and dashboard creation to support data-driven decision-making.
+
 
 ## Project Status
 
